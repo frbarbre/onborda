@@ -529,12 +529,12 @@ const Onborda = ({ children, shadowRgb = "0, 0, 0", shadowOpacity = "0.2", cardT
                 isOnbordaVisible &&
                 CardComponent &&
                 currentTourObject &&
-                isScrolling && (_jsx(motion.div, { className: "fixed inset-0 pointer-events-none z-[997]", style: {
+                isScrolling && (_jsx(motion.div, { className: "fixed inset-0 pointer-events-none z-30", style: {
                     background: `rgba(${shadowRgb}, ${shadowOpacity})`,
                 } })), pointerPosition &&
                 isOnbordaVisible &&
                 CardComponent &&
-                currentTourObject && (_jsxs(Portal, { children: [_jsx(motion.div, { "data-name": "onborda-overlay", className: "absolute inset-0 pointer-events-none z-[997]", initial: "hidden", animate: isOnbordaVisible ? "visible" : "hidden", variants: variants, transition: { duration: 0.5 }, children: _jsx(motion.div, { "data-name": "onborda-pointer", className: "relative z-[998]", style: {
+                currentTourObject && (_jsxs(Portal, { children: [_jsx(motion.div, { "data-name": "onborda-overlay", className: "absolute inset-0 pointer-events-none z-30", initial: "hidden", animate: isOnbordaVisible ? "visible" : "hidden", variants: variants, transition: { duration: 0.5 }, children: _jsx(motion.div, { "data-name": "onborda-pointer", className: "relative z-40", style: {
                                 boxShadow: `0 0 200vw 200vh rgba(${shadowRgb}, ${shadowOpacity})`,
                                 borderRadius: `${pointerRadius}px ${pointerRadius}px ${pointerRadius}px ${pointerRadius}px`,
                             }, initial: pointerPosition
@@ -555,12 +555,12 @@ const Onborda = ({ children, shadowRgb = "0, 0, 0", shadowOpacity = "0.2", cardT
                                 : {}, transition: {
                                 ...cardTransition,
                                 opacity: { duration: 0 }, // Smooth fade for opacity
-                            }, children: _jsx(motion.div, { className: "absolute flex flex-col max-w-[100%] transition-all min-w-min pointer-events-auto z-[999]", "data-name": "onborda-card", animate: {
+                            }, children: _jsx(motion.div, { className: "absolute flex flex-col max-w-[100%] transition-all min-w-min pointer-events-auto z-50", "data-name": "onborda-card", animate: {
                                     opacity: isScrolling ? 0 : 1,
                                 }, style: style, children: _jsx(CardComponent, { step: currentTourSteps?.[currentStep], tour: currentTourObject, tours: tours, currentStep: currentStep, totalSteps: currentTourSteps?.length ?? 0, nextStep: nextStep, prevStep: prevStep, setStep: setStep, closeOnborda: closeOnborda, setOnbordaVisible: setOnbordaVisible, arrow: _jsx(CardArrow, { isVisible: currentTourSteps?.[currentStep]
                                             ? hasSelector(currentTourSteps?.[currentStep])
                                             : false }), completedSteps: Array.from(completedSteps), pendingRouteChange: pendingRouteChange }) }) }) }), TourComponent && (_jsx(motion.div, { "data-name": "onborda-tour-wrapper", animate: {
                             opacity: isScrolling ? 0 : 1,
-                        }, className: "fixed top-0 left-0 z-[998] w-screen h-screen pointer-events-none", children: _jsx(motion.div, { "data-name": "onborda-tour", className: "pointer-events-auto", children: _jsx(TourComponent, { tour: currentTourObject, currentTour: currentTour, currentStep: currentStep, setStep: setStep, completedSteps: Array.from(completedSteps), closeOnborda: closeOnborda }) }) }))] }))] }));
+                        }, className: "fixed top-0 left-0 z-40 w-screen h-screen pointer-events-none", children: _jsx(motion.div, { "data-name": "onborda-tour", className: "pointer-events-auto", children: _jsx(TourComponent, { tour: currentTourObject, currentTour: currentTour, currentStep: currentStep, setStep: setStep, completedSteps: Array.from(completedSteps), closeOnborda: closeOnborda }) }) }))] }))] }));
 };
 export default Onborda;
